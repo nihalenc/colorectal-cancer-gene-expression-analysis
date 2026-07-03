@@ -1,0 +1,23 @@
+# Core scientific stack
+numpy>=1.26
+pandas>=2.0
+scipy>=1.13
+statsmodels>=0.14
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+statannotations>=0.7
+
+# Bioinformatics and survival analysis
+GEOparse>=2.0
+gseapy>=1.1
+lifelines>=0.30
+
+# Machine learning and network analysis
+scikit-learn>=1.4
+networkx>=3.2
+
+# Notebook support
+jupyter
+ipykernel

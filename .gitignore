@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated analysis outputs
+WGCNA_output/
+GO_enrichment_output/
+
+# GEO downloaded files and large local data files
+GSE*/
+GSE*.soft.gz
+GSE*.txt
+GPL*.soft.gz
+*.tar
+*.gz
+*.zip
+
+# Generated figures / temporary outputs
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.html
+*.csv
+
+# Keep source files in repo if explicitly added later
+!README.md
+!requirements.txt
+!LICENSE
+!*.ipynb
